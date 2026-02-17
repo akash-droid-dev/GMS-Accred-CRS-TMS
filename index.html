@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GMS · Accreditation, CRS & TMS — UI/UX Screens</title>
+  <style>
+    :root {
+      --light-green: #98D98E;
+      --light-blue: #87CEEB;
+      --light-saffron: #FFB366;
+      --white: #FFFFFF;
+      --text: #2C3E50;
+      --muted: #6C757D;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: linear-gradient(135deg, var(--white) 0%, #E8F5E9 50%, #E3F2FD 100%);
+      color: var(--text);
+      min-height: 100vh;
+    }
+    header {
+      background: var(--light-blue);
+      padding: 1.5rem 2rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+    header h1 { margin: 0; font-size: 1.5rem; }
+    header p { margin: 0.25rem 0 0; font-size: 0.9rem; color: var(--muted); }
+    main { max-width: 900px; margin: 0 auto; padding: 2rem; }
+    h2 {
+      color: var(--text);
+      border-bottom: 2px solid var(--light-green);
+      padding-bottom: 0.5rem;
+      margin-top: 2rem;
+    }
+    .card {
+      background: var(--white);
+      border-radius: 12px;
+      padding: 1.25rem 1.5rem;
+      margin: 1rem 0;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+      border: 1px solid #E0E0E0;
+    }
+    .card h3 { margin: 0 0 0.5rem; font-size: 1.1rem; }
+    .card p { margin: 0; font-size: 0.9rem; color: var(--muted); }
+    .card a {
+      display: inline-block;
+      margin-top: 0.75rem;
+      padding: 0.5rem 1rem;
+      background: var(--light-green);
+      color: var(--text);
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .card a:hover { background: #85c97b; }
+    .links { margin-top: 1.5rem; }
+    .links a {
+      display: inline-block;
+      margin-right: 1rem;
+      margin-bottom: 0.5rem;
+      padding: 0.5rem 1rem;
+      background: var(--light-saffron);
+      color: var(--text);
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .links a:hover { opacity: 0.95; }
+    footer { text-align: center; padding: 2rem; font-size: 0.85rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>GMS — Accreditation, CRS & TMS</h1>
+    <p>World Yogasana Championship 2026 · UI/UX screen designs (Registration, TMS, Accreditation & Super Admin)</p>
+  </header>
+  <main>
+    <div class="card">
+      <h3>📄 Full catalogue</h3>
+      <p>Complete index of all screens with descriptions and FRD references.</p>
+      <a href="README.md">View README (catalogue)</a>
+    </div>
+    <div class="card">
+      <h3>🎨 Design tokens</h3>
+      <p>Light Green, Light Blue, Light Saffron & White — WYC 2026 colour code.</p>
+      <a href="DESIGN-TOKENS.md">Design tokens</a>
+    </div>
+
+    <h2>Super Admin Panel (11 screens)</h2>
+    <div class="card">
+      <h3>Super Admin</h3>
+      <p>Login, Dashboard, Users & Roles, Registration Config, Delegations, Verification Queue, ID Issuance, Integrations, Reports, Audit Logs, Support Desk.</p>
+      <a href="super-admin/01-super-admin-login.svg">View first screen (Login)</a>
+      <div class="links">
+        <a href="super-admin/02-super-admin-dashboard.svg">Dashboard</a>
+        <a href="super-admin/03-users-and-roles.svg">Users & Roles</a>
+        <a href="super-admin/06-verification-queue.svg">Verification Queue</a>
+      </div>
+    </div>
+
+    <h2>Module A — Registration & Verification (6 screens)</h2>
+    <div class="card">
+      <h3>Registration</h3>
+      <p>Login (National/International OTP), Create Delegation, Participant Form, Document Uploads, Event Entries, Submission Acknowledgement.</p>
+      <a href="registration/01-registration-login.svg">View first screen</a>
+      <div class="links">
+        <a href="registration/02-create-delegation.svg">Create Delegation</a>
+        <a href="registration/05-event-entries.svg">Event Entries</a>
+      </div>
+    </div>
+
+    <h2>Module B — TMS (5 screens)</h2>
+    <div class="card">
+      <h3>Tournament Management System</h3>
+      <p>Tournament Setup, Eligibility Matrix & Medal Plan, Participant Directory & Schedule, Scoring & Results Approval, Medal Tally & Reports.</p>
+      <a href="tms/01-tournament-setup-edition.svg">View first screen</a>
+      <div class="links">
+        <a href="tms/03-participant-directory-schedule.svg">Schedule</a>
+        <a href="tms/05-medal-tally-reports.svg">Medal Tally</a>
+      </div>
+    </div>
+
+    <h2>Module C — Accreditation (3 screens)</h2>
+    <div class="card">
+      <h3>Accreditation</h3>
+      <p>Accreditation Queue, Print / Issue / Reissue, Scan Validation Console.</p>
+      <a href="accreditation/01-accreditation-queue.svg">View first screen</a>
+      <div class="links">
+        <a href="accreditation/02-print-issue-reissue.svg">Print & Issue</a>
+        <a href="accreditation/03-scan-validation.svg">Scan Console</a>
+      </div>
+    </div>
+  </main>
+  <footer>
+    WYC 2026 Master FRD · All screens in SVG · <a href="https://github.com/akash-droid-dev/GMS-Accred-CRS-TMS">Repository</a>
+  </footer>
+</body>
+</html>

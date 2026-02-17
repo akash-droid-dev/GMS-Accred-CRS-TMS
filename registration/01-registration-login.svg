@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="regBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF"/>
+      <stop offset="50%" style="stop-color:#E8F5E9"/>
+      <stop offset="100%" style="stop-color:#E3F2FD"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#regBg)"/>
+  <rect x="0" y="0" width="1200" height="80" fill="#87CEEB"/>
+  <text x="24" y="48" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#2C3E50">World Yogasana Championship 2026</text>
+  <text x="1100" y="48" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Registration Portal</text>
+  <rect x="360" y="160" width="480" height="500" rx="12" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="600" y="220" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#2C3E50" text-anchor="middle">Participant Login</text>
+  <text x="600" y="252" font-family="system-ui, sans-serif" font-size="13" fill="#6C757D" text-anchor="middle">National: Mobile OTP " International: Email OTP (REG-001)</text>
+  <!-- Delegation type toggle -->
+  <rect x="400" y="280" width="200" height="44" rx="8" fill="#98D98E"/>
+  <text x="500" y="308" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#2C3E50" text-anchor="middle">National</text>
+  <rect x="600" y="280" width="200" height="44" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="700" y="308" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50" text-anchor="middle">International</text>
+  <!-- National: Mobile -->
+  <text x="400" y="358" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#2C3E50">Mobile Number</text>
+  <rect x="400" y="366" width="400" height="44" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="420" y="394" font-family="system-ui, sans-serif" font-size="14" fill="#6C757D">+91 98765 43210</text>
+  <text x="400" y="438" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#2C3E50">OTP</text>
+  <rect x="400" y="446" width="200" height="44" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="420" y="474" font-family="system-ui, sans-serif" font-size="14" fill="#6C757D">Enter 6-digit OTP</text>
+  <rect x="620" y="446" width="180" height="44" rx="8" fill="#87CEEB"/>
+  <text x="710" y="474" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#2C3E50" text-anchor="middle">Send OTP</text>
+  <text x="600" y="522" font-family="system-ui, sans-serif" font-size="11" fill="#6C757D" text-anchor="middle">Email optional but recommended for National users</text>
+  <rect x="400" y="550" width="400" height="48" rx="8" fill="#FFB366"/>
+  <text x="600" y="580" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#2C3E50" text-anchor="middle">Login</text>
+  <text x="600" y="630" font-family="system-ui, sans-serif" font-size="12" fill="#6C757D" text-anchor="middle">Rate limiting + CAPTCHA at OTP request. One account = multiple applications only if OC policy allows (REG-002)</text>
+</svg>

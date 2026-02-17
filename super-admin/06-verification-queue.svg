@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" width="1400" height="900">
+  <defs><linearGradient id="vqBg" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" style="stop-color:#FFFFFF"/><stop offset="100%" style="stop-color:#FFF8E7"/></linearGradient></defs>
+  <rect width="1400" height="900" fill="url(#vqBg)"/>
+  <rect x="0" y="0" width="1400" height="64" fill="#87CEEB"/>
+  <text x="24" y="38" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#2C3E50">WYC 2026 " Unified Admin Panel</text>
+  <rect x="0" y="64" width="220" height="836" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="24" y="128" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Home Dashboard</text>
+  <text x="24" y="164" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Users &amp; Roles</text>
+  <text x="24" y="200" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Registration Config</text>
+  <text x="24" y="236" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Delegations</text>
+  <rect x="12" y="266" width="196" height="36" rx="6" fill="#98D98E"/>
+  <text x="110" y="289" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#2C3E50" text-anchor="middle">Verification Queue</text>
+  <text x="24" y="332" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">ID Issuance</text>
+  <text x="24" y="368" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Integrations</text>
+  <text x="24" y="404" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Reports</text>
+  <text x="24" y="440" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Audit Logs</text>
+  <text x="24" y="476" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Support Desk</text>
+  <text x="248" y="108" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#2C3E50">Verification Queue</text>
+  <text x="248" y="136" font-family="system-ui, sans-serif" font-size="13" fill="#6C757D">Assign, review, correction request, approve/reject. All decisions require reason; audit logged; notifications sent (VER-001)</text>
+  <rect x="248" y="156" width="180" height="40" rx="8" fill="#98D98E"/>
+  <text x="338" y="181" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#2C3E50" text-anchor="middle">Pending (142)</text>
+  <rect x="438" y="156" width="160" height="40" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="518" y="181" font-family="system-ui, sans-serif" font-size="13" fill="#2C3E50" text-anchor="middle">Correction Req (28)</text>
+  <rect x="608" y="156" width="120" height="40" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="668" y="181" font-family="system-ui, sans-serif" font-size="13" fill="#2C3E50" text-anchor="middle">Approved</text>
+  <rect x="738" y="156" width="100" height="40" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="788" y="181" font-family="system-ui, sans-serif" font-size="13" fill="#2C3E50" text-anchor="middle">Rejected</text>
+  <rect x="248" y="216" width="1100" height="480" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="248" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#2C3E50">Pending Verification  Assign &amp; Review</text>
+  <line x1="248" y1="268" x2="1348" y2="268" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="298" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Application ID</text>
+  <text x="400" y="298" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Name / Role / Delegation</text>
+  <text x="720" y="298" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Submitted</text>
+  <text x="820" y="298" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Assigned To</text>
+  <text x="980" y="298" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Actions</text>
+  <line x1="248" y1="314" x2="1348" y2="314" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="344" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">APP-2026-001422</text>
+  <text x="400" y="344" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Priya Sharma / Athlete / India</text>
+  <text x="720" y="344" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">16 Feb 14:20</text>
+  <rect x="820" y="324" width="120" height="28" rx="6" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="880" y="342" font-family="system-ui, sans-serif" font-size="11" fill="#6C757D" text-anchor="middle">Assign to me</text>
+  <rect x="980" y="324" width="70" height="28" rx="6" fill="#87CEEB"/>
+  <text x="1015" y="342" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2C3E50" text-anchor="middle">Review</text>
+  <text x="268" y="378" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">APP-2026-001421</text>
+  <text x="400" y="378" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">John Doe / Coach / USA</text>
+  <text x="720" y="378" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">16 Feb 13:55</text>
+  <text x="820" y="378" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">verifier@wyc.org</text>
+  <rect x="980" y="358" width="70" height="28" rx="6" fill="#87CEEB"/>
+  <text x="1015" y="376" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2C3E50" text-anchor="middle">Review</text>
+  <text x="268" y="412" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">APP-2026-001420</text>
+  <text x="400" y="412" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Amit Kumar / Athlete / Maharashtra</text>
+  <text x="720" y="412" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">16 Feb 12:10</text>
+  <text x="820" y="412" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50"></text>
+  <rect x="980" y="402" width="70" height="28" rx="6" fill="#87CEEB"/>
+  <text x="1015" y="420" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2C3E50" text-anchor="middle">Review</text>
+  <line x1="248" y1="436" x2="1348" y2="436" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="470" font-family="system-ui, sans-serif" font-size="11" fill="#6C757D">On Review: open application ’ verify documents &amp; eligibility ’ Approve / Reject / Request Correction (field-level comments). Partial correction unlock: only selected fields editable (VER-002)</text>
+  <rect x="268" y="500" width="140" height="36" rx="6" fill="#98D98E"/>
+  <text x="338" y="523" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#2C3E50" text-anchor="middle">Approve</text>
+  <rect x="418" y="500" width="160" height="36" rx="6" fill="#FFB366"/>
+  <text x="498" y="523" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#2C3E50" text-anchor="middle">Request Correction</text>
+  <rect x="588" y="500" width="100" height="36" rx="6" fill="#E0E0E0"/>
+  <text x="638" y="523" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#2C3E50" text-anchor="middle">Reject</text>
+  <text x="268" y="560" font-family="system-ui, sans-serif" font-size="11" fill="#6C757D">On Approval: Unique WYC ID generated (one-time, immutable). Identity-critical fields locked. Data pushed to TMS &amp; Accreditation (ID-001, INT-001)</text>
+</svg>

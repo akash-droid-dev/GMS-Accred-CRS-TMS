@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" width="1400" height="900">
+  <defs><linearGradient id="sdBg" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" style="stop-color:#FFFFFF"/><stop offset="100%" style="stop-color:#E3F2FD"/></linearGradient></defs>
+  <rect width="1400" height="900" fill="url(#sdBg)"/>
+  <rect x="0" y="0" width="1400" height="64" fill="#87CEEB"/>
+  <text x="24" y="38" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#2C3E50">WYC 2026 " Unified Admin Panel</text>
+  <rect x="0" y="64" width="220" height="836" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="24" y="128" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Home Dashboard</text>
+  <text x="24" y="164" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Users &amp; Roles</text>
+  <text x="24" y="200" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Registration Config</text>
+  <text x="24" y="236" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Delegations</text>
+  <text x="24" y="272" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Verification Queue</text>
+  <text x="24" y="308" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">ID Issuance</text>
+  <text x="24" y="344" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Integrations</text>
+  <text x="24" y="380" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Reports</text>
+  <text x="24" y="416" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Audit Logs</text>
+  <rect x="12" y="446" width="196" height="36" rx="6" fill="#98D98E"/>
+  <text x="110" y="469" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#2C3E50" text-anchor="middle">Support Desk</text>
+  <text x="248" y="108" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#2C3E50">Support Desk</text>
+  <text x="248" y="136" font-family="system-ui, sans-serif" font-size="13" fill="#6C757D">Resend OTP, unlock accounts, reset MFA</text>
+  <rect x="248" y="166" width="400" height="44" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="193" font-family="system-ui, sans-serif" font-size="13" fill="#6C757D">Search by email, mobile, Application ID...</text>
+  <rect x="668" y="166" width="120" height="44" rx="8" fill="#87CEEB"/>
+  <text x="728" y="193" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#2C3E50" text-anchor="middle">Search</text>
+  <rect x="248" y="230" width="1100" height="380" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="262" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#2C3E50">User Support Actions</text>
+  <line x1="248" y1="282" x2="1348" y2="282" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="312" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Action</text>
+  <text x="450" y="312" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Description</text>
+  <text x="900" y="312" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Perform</text>
+  <line x1="248" y1="328" x2="1348" y2="328" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="358" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Resend OTP</text>
+  <text x="450" y="358" font-family="system-ui, sans-serif" font-size="11" fill="#2C3E50">Send new OTP to user email/mobile; rate limit applies</text>
+  <rect x="900" y="338" width="100" height="28" rx="6" fill="#98D98E"/>
+  <text x="950" y="356" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2C3E50" text-anchor="middle">Resend</text>
+  <text x="268" y="392" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Unlock Account</text>
+  <text x="450" y="392" font-family="system-ui, sans-serif" font-size="11" fill="#2C3E50">Clear lockout after repeated OTP failures; audit logged</text>
+  <rect x="900" y="372" width="100" height="28" rx="6" fill="#FFB366"/>
+  <text x="950" y="390" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2C3E50" text-anchor="middle">Unlock</text>
+  <text x="268" y="426" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Reset MFA</text>
+  <text x="450" y="426" font-family="system-ui, sans-serif" font-size="11" fill="#2C3E50">Reset two-factor for admin/verifier; requires Super Admin or policy</text>
+  <rect x="900" y="406" width="100" height="28" rx="6" fill="#87CEEB"/>
+  <text x="950" y="424" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2C3E50" text-anchor="middle">Reset</text>
+  <line x1="248" y1="446" x2="1348" y2="446" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="480" font-family="system-ui, sans-serif" font-size="11" fill="#6C757D">All actions are audited. Account lockout and OTP validity configurable in Registration Config.</text>
+  <!-- Global search callout -->
+  <rect x="248" y="630" width="1100" height="160" rx="8" fill="#FFF8E7" stroke="#FFB366" stroke-width="1"/>
+  <text x="268" y="662" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#2C3E50">Global Search (Unified Admin)</text>
+  <text x="268" y="688" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Search by: WYC ID / Application ID / Name / Passport or Aadhaar (masked) / Country / Category</text>
+  <text x="268" y="714" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">From a single profile view, admin sees Registration details, TMS entries/results, and Accreditation status.</text>
+  <rect x="268" y="730" width="200" height="36" rx="6" fill="#87CEEB"/>
+  <text x="368" y="753" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#2C3E50" text-anchor="middle">Open Global Search</text>
+</svg>

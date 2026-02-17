@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" width="1400" height="900">
+  <defs><linearGradient id="mtBg" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" style="stop-color:#FFFFFF"/><stop offset="100%" style="stop-color:#F0FDF4"/></linearGradient></defs>
+  <rect width="1400" height="900" fill="url(#mtBg)"/>
+  <rect x="0" y="0" width="1400" height="64" fill="#87CEEB"/>
+  <text x="24" y="38" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#2C3E50">WYC 2026 " TMS</text>
+  <text x="248" y="108" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#2C3E50">Medal Tally &amp; Rankings (FR-081, FR-082) / Reports (FR-090, FR-091)</text>
+  <rect x="248" y="156" width="1100" height="340" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="188" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#2C3E50">Medal Tally (per country/state; overall and gender split; gold-first then total)</text>
+  <line x1="248" y1="208" x2="1348" y2="208" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="238" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Rank</text>
+  <text x="360" y="238" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Country / State</text>
+  <text x="600" y="238" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Gold</text>
+  <text x="680" y="238" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Silver</text>
+  <text x="760" y="238" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Bronze</text>
+  <text x="840" y="238" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Total</text>
+  <line x1="248" y1="254" x2="1348" y2="254" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="284" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">1</text>
+  <text x="360" y="284" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">India</text>
+  <text x="600" y="284" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">12</text>
+  <text x="680" y="284" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">8</text>
+  <text x="760" y="284" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">6</text>
+  <text x="840" y="284" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">26</text>
+  <text x="268" y="318" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">2</text>
+  <text x="360" y="318" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">USA</text>
+  <text x="600" y="318" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">5</text>
+  <text x="680" y="318" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">7</text>
+  <text x="760" y="318" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">4</text>
+  <text x="840" y="318" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">16</text>
+  <text x="268" y="352" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">3</text>
+  <text x="360" y="352" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Japan</text>
+  <text x="600" y="352" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">4</text>
+  <text x="680" y="352" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">5</text>
+  <text x="760" y="352" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">3</text>
+  <text x="840" y="352" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">12</text>
+  <line x1="248" y1="372" x2="1348" y2="372" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="406" font-family="system-ui, sans-serif" font-size="11" fill="#6C757D">Medals assigned from final results; medal ceremony lists and certificates dataset. Tally reconciles with medal plan (92 each color).</text>
+  <rect x="248" y="516" width="1100" height="320" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="548" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#2C3E50">Operational Reports &amp; Results Book (FR-090, FR-091)</text>
+  <line x1="248" y1="568" x2="1348" y2="568" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="598" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Report</text>
+  <text x="550" y="598" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Description</text>
+  <text x="950" y="598" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Export</text>
+  <line x1="248" y1="614" x2="1348" y2="614" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="644" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Schedule PDF</text>
+  <text x="550" y="644" font-family="system-ui, sans-serif" font-size="11" fill="#2C3E50">Day-wise schedule by venue/FOP</text>
+  <rect x="950" y="624" width="80" height="28" rx="6" fill="#98D98E"/>
+  <text x="990" y="642" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2C3E50" text-anchor="middle">PDF</text>
+  <text x="268" y="678" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Start Lists</text>
+  <text x="550" y="678" font-family="system-ui, sans-serif" font-size="11" fill="#2C3E50">Per session; printable</text>
+  <rect x="950" y="658" width="80" height="28" rx="6" fill="#98D98E"/>
+  <text x="990" y="676" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2C3E50" text-anchor="middle">PDF</text>
+  <text x="268" y="712" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Judge Assignment Sheets / Check-in Lists / Incident Logs</text>
+  <text x="550" y="712" font-family="system-ui, sans-serif" font-size="11" fill="#2C3E50">Operational</text>
+  <rect x="950" y="692" width="80" height="28" rx="6" fill="#98D98E"/>
+  <text x="990" y="710" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2C3E50" text-anchor="middle">PDF</text>
+  <text x="268" y="746" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Results Book</text>
+  <text x="550" y="746" font-family="system-ui, sans-serif" font-size="11" fill="#2C3E50">Event structure, participants, start lists, results, medal tally; version-stamped</text>
+  <rect x="950" y="726" width="80" height="28" rx="6" fill="#FFB366"/>
+  <text x="990" y="744" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2C3E50" text-anchor="middle">PDF</text>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" width="1400" height="900">
+  <defs>
+    <linearGradient id="urBg" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" style="stop-color:#FFFFFF"/><stop offset="100%" style="stop-color:#F5F9FF"/></linearGradient>
+  </defs>
+  <rect width="1400" height="900" fill="url(#urBg)"/>
+  <rect x="0" y="0" width="1400" height="64" fill="#87CEEB"/>
+  <text x="24" y="38" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#2C3E50">WYC 2026 " Unified Admin Panel</text>
+  <rect x="0" y="64" width="220" height="836" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="24" y="128" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Home Dashboard</text>
+  <rect x="12" y="158" width="196" height="36" rx="6" fill="#98D98E"/>
+  <text x="110" y="181" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#2C3E50" text-anchor="middle">Users &amp; Roles</text>
+  <text x="24" y="230" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Registration Config</text>
+  <text x="24" y="266" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Delegations</text>
+  <text x="24" y="302" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Verification Queue</text>
+  <text x="24" y="338" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">ID Issuance</text>
+  <text x="24" y="374" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Integrations</text>
+  <text x="24" y="410" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Reports</text>
+  <text x="24" y="446" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Audit Logs</text>
+  <text x="24" y="482" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Support Desk</text>
+  <!-- Main -->
+  <text x="248" y="108" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#2C3E50">Users &amp; Roles</text>
+  <text x="248" y="136" font-family="system-ui, sans-serif" font-size="13" fill="#6C757D">RBAC, user lifecycle, MFA policies</text>
+  <rect x="248" y="156" width="200" height="40" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="181" font-family="system-ui, sans-serif" font-size="13" fill="#6C757D">Search users...</text>
+  <rect x="468" y="156" width="140" height="40" rx="8" fill="#87CEEB"/>
+  <text x="538" y="181" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#2C3E50" text-anchor="middle">Add User</text>
+  <rect x="628" y="156" width="140" height="40" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="698" y="181" font-family="system-ui, sans-serif" font-size="13" fill="#2C3E50" text-anchor="middle">Manage Roles</text>
+  <rect x="788" y="156" width="160" height="40" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="868" y="181" font-family="system-ui, sans-serif" font-size="13" fill="#2C3E50" text-anchor="middle">MFA Policies</text>
+  <!-- Roles table -->
+  <rect x="248" y="216" width="1100" height="420" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="248" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#2C3E50">Role Definitions (configurable via Unified Admin)</text>
+  <line x1="248" y1="268" x2="1348" y2="268" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="298" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Role</text>
+  <text x="480" y="298" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Primary Responsibilities</text>
+  <text x="1000" y="298" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Permissions</text>
+  <line x1="248" y1="314" x2="1348" y2="314" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="344" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Super Admin</text>
+  <text x="480" y="344" font-family="system-ui, sans-serif" font-size="11" fill="#2C3E50">System-wide config, security, API keys, environment controls</text>
+  <text x="1000" y="344" font-family="system-ui, sans-serif" font-size="11" fill="#6C757D">Full access</text>
+  <text x="268" y="378" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">OC Admin</text>
+  <text x="480" y="378" font-family="system-ui, sans-serif" font-size="11" fill="#2C3E50">Configure masters, fees, users/roles, reports, audit</text>
+  <text x="1000" y="378" font-family="system-ui, sans-serif" font-size="11" fill="#6C757D">Masters, Reports</text>
+  <text x="268" y="412" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">OC Verifier</text>
+  <text x="480" y="412" font-family="system-ui, sans-serif" font-size="11" fill="#2C3E50">Validate documents, request corrections, approve/reject</text>
+  <text x="1000" y="412" font-family="system-ui, sans-serif" font-size="11" fill="#6C757D">Verification Queue</text>
+  <text x="268" y="446" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">TMS Operator</text>
+  <text x="480" y="446" font-family="system-ui, sans-serif" font-size="11" fill="#2C3E50">Schedules, draws, entries, results, medal tally, exports</text>
+  <text x="1000" y="446" font-family="system-ui, sans-serif" font-size="11" fill="#6C757D">TMS module</text>
+  <text x="268" y="480" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Accreditation Operator</text>
+  <text x="480" y="480" font-family="system-ui, sans-serif" font-size="11" fill="#2C3E50">Validate identity, assign badge/zone, print, reissue</text>
+  <text x="1000" y="480" font-family="system-ui, sans-serif" font-size="11" fill="#6C757D">Accreditation</text>
+  <text x="268" y="514" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Team Manager (Applicant)</text>
+  <text x="480" y="514" font-family="system-ui, sans-serif" font-size="11" fill="#2C3E50">Create delegation, manage participants, submit application</text>
+  <text x="1000" y="514" font-family="system-ui, sans-serif" font-size="11" fill="#6C757D">Registration portal</text>
+  <line x1="248" y1="536" x2="1348" y2="536" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="618" font-family="system-ui, sans-serif" font-size="11" fill="#6C757D">Attempting access without permission must be blocked and logged (COM-001)</text>
+  <!-- User list snippet -->
+  <rect x="248" y="656" width="1100" height="180" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="688" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#2C3E50">Recent Users</text>
+  <line x1="248" y1="708" x2="1348" y2="708" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="738" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Email / Name</text>
+  <text x="500" y="738" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Role</text>
+  <text x="700" y="738" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Status</text>
+  <text x="900" y="738" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">MFA</text>
+  <text x="268" y="768" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">admin@wyc2026.org</text>
+  <text x="500" y="768" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Super Admin</text>
+  <text x="700" y="768" font-family="system-ui, sans-serif" font-size="12" fill="#98D98E">Active</text>
+  <text x="900" y="768" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Enabled</text>
+  <text x="268" y="798" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">verifier@wyc2026.org</text>
+  <text x="500" y="798" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">OC Verifier</text>
+  <text x="700" y="798" font-family="system-ui, sans-serif" font-size="12" fill="#98D98E">Active</text>
+  <text x="900" y="798" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Enabled</text>
+</svg>

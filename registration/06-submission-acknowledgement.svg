@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700">
+  <defs><linearGradient id="ackBg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#FFFFFF"/><stop offset="100%" style="stop-color:#E8F5E9"/></linearGradient></defs>
+  <rect width="1200" height="700" fill="url(#ackBg)"/>
+  <rect x="0" y="0" width="1200" height="64" fill="#87CEEB"/>
+  <text x="24" y="38" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#2C3E50">WYC 2026 " Registration</text>
+  <rect x="320" y="140" width="560" height="400" rx="12" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <rect x="400" y="200" width="400" height="80" rx="40" fill="#98D98E"/>
+  <text x="600" y="252" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="#2C3E50" text-anchor="middle">Application Submitted</text>
+  <text x="600" y="320" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50" text-anchor="middle">You will receive an acknowledgement message and email.</text>
+  <text x="600" y="348" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50" text-anchor="middle">No unique participant ID is shown at this stage (REG-040  Critical).</text>
+  <text x="600" y="390" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#2C3E50" text-anchor="middle">Application ID (for tracking only): APP-2026-001422</text>
+  <text x="600" y="418" font-family="system-ui, sans-serif" font-size="12" fill="#6C757D" text-anchor="middle">Status: Submitted / Pending Verification</text>
+  <text x="600" y="448" font-family="system-ui, sans-serif" font-size="12" fill="#6C757D" text-anchor="middle">OC Verification Team will review. You may be asked for corrections or receive approval. Unique WYC ID is issued only after approval.</text>
+  <rect x="460" y="490" width="280" height="44" rx="8" fill="#87CEEB"/>
+  <text x="600" y="518" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#2C3E50" text-anchor="middle">Track Status / Back to Dashboard</text>
+</svg>

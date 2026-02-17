@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" width="1400" height="900">
+  <defs><linearGradient id="pirBg" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" style="stop-color:#FFFFFF"/><stop offset="100%" style="stop-color:#FFF8E7"/></linearGradient></defs>
+  <rect width="1400" height="900" fill="url(#pirBg)"/>
+  <rect x="0" y="0" width="1400" height="64" fill="#87CEEB"/>
+  <text x="24" y="38" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#2C3E50">WYC 2026 " Accreditation</text>
+  <text x="248" y="108" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#2C3E50">Print, Issue &amp; Reissue (FR-ACC-009 to FR-ACC-021)</text>
+  <text x="248" y="136" font-family="system-ui, sans-serif" font-size="13" fill="#6C757D">Template by role; QR token (no PII); print single/bulk; issue control; reissue revokes previous; revoke with reason</text>
+  <rect x="248" y="156" width="1100" height="380" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="188" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#2C3E50">Template Mapping (FR-ACC-009) &amp; Print</text>
+  <text x="268" y="212" font-family="system-ui, sans-serif" font-size="12" fill="#6C757D">Role ’ Credential template. Switch template before printing. QR token = (WYC ID, Credential Version) server-side (FR-ACC-010)</text>
+  <line x1="248" y1="228" x2="1348" y2="228" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="258" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Role</text>
+  <text x="400" y="258" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Template</text>
+  <text x="650" y="258" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Ready Count</text>
+  <text x="800" y="258" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Actions</text>
+  <line x1="248" y1="274" x2="1348" y2="274" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="304" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Athlete</text>
+  <text x="400" y="304" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Athlete Badge v1</text>
+  <text x="650" y="304" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">45</text>
+  <rect x="800" y="284" width="90" height="28" rx="6" fill="#87CEEB"/>
+  <text x="845" y="302" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2C3E50" text-anchor="middle">Print One</text>
+  <rect x="900" y="284" width="90" height="28" rx="6" fill="#98D98E"/>
+  <text x="945" y="302" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2C3E50" text-anchor="middle">Bulk Print</text>
+  <text x="268" y="338" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Coach</text>
+  <text x="400" y="338" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Coach Badge v1</text>
+  <text x="650" y="338" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">12</text>
+  <rect x="800" y="318" width="90" height="28" rx="6" fill="#87CEEB"/>
+  <text x="845" y="336" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2C3E50" text-anchor="middle">Print One</text>
+  <rect x="900" y="318" width="90" height="28" rx="6" fill="#98D98E"/>
+  <text x="945" y="336" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2C3E50" text-anchor="middle">Bulk Print</text>
+  <line x1="248" y1="354" x2="1348" y2="354" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="388" font-family="system-ui, sans-serif" font-size="11" fill="#6C757D">Print single (PDF) + mark Printed (FR-ACC-011). Bulk with batching/failure handling (FR-ACC-012). Print queue: Queued/Generated/Failed, retry (FR-ACC-013). Issue only for Printed; no duplicate issue same version (FR-ACC-014). Issuance log: issuer, time, location (FR-ACC-015). Reissue increments version, revokes previous (FR-ACC-020). Revoke with reason; deny at scan (FR-ACC-021)</text>
+  <rect x="248" y="556" width="1100" height="280" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="588" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#2C3E50">Issuance Log &amp; Reissue / Revoke</text>
+  <line x1="248" y1="608" x2="1348" y2="608" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="638" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">WYC ID</text>
+  <text x="420" y="638" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Version</text>
+  <text x="520" y="638" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Printed / Issued</text>
+  <text x="720" y="638" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Issuer / Time</text>
+  <text x="1000" y="638" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Action</text>
+  <line x1="248" y1="654" x2="1348" y2="654" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="684" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">WYC26-000756</text>
+  <text x="420" y="684" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">1</text>
+  <text x="520" y="684" font-family="system-ui, sans-serif" font-size="12" fill="#98D98E">Printed, Issued</text>
+  <text x="720" y="684" font-family="system-ui, sans-serif" font-size="11" fill="#2C3E50">op@wyc.org  16 Feb 15:30</text>
+  <rect x="1000" y="664" width="80" height="28" rx="6" fill="#FFB366"/>
+  <text x="1040" y="682" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2C3E50" text-anchor="middle">Reissue</text>
+  <text x="268" y="718" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">WYC26-000754</text>
+  <text x="420" y="718" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">1</text>
+  <text x="520" y="718" font-family="system-ui, sans-serif" font-size="12" fill="#E74C3C">Revoked</text>
+  <text x="720" y="718" font-family="system-ui, sans-serif" font-size="11" fill="#2C3E50">admin  16 Feb 14:00 (reason: lost)</text>
+  <text x="1000" y="718" font-family="system-ui, sans-serif" font-size="11" fill="#6C757D"></text>
+</svg>

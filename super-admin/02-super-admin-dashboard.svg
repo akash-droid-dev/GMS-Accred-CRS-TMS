@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" width="1400" height="900">
+  <defs>
+    <linearGradient id="dashBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FFFFFF"/>
+      <stop offset="30%" style="stop-color:#F5F9FF"/>
+      <stop offset="100%" style="stop-color:#F0FDF4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="900" fill="url(#dashBg)"/>
+  <!-- Top bar -->
+  <rect x="0" y="0" width="1400" height="64" fill="#87CEEB"/>
+  <text x="24" y="38" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#2C3E50">WYC 2026 " Unified Admin Panel</text>
+  <text x="1250" y="38" font-family="system-ui, sans-serif" font-size="13" fill="#2C3E50">Super Admin</text>
+  <!-- Sidebar -->
+  <rect x="0" y="64" width="220" height="836" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="20" y="110" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#6C757D">NAVIGATION</text>
+  <rect x="12" y="128" width="196" height="36" rx="6" fill="#98D98E"/>
+  <text x="110" y="151" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#2C3E50" text-anchor="middle">Home Dashboard</text>
+  <text x="24" y="200" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Users &amp; Roles</text>
+  <text x="24" y="236" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Registration Config</text>
+  <text x="24" y="272" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Delegations</text>
+  <text x="24" y="308" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Verification Queue</text>
+  <text x="24" y="344" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">ID Issuance</text>
+  <text x="24" y="380" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Integrations</text>
+  <text x="24" y="416" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Reports</text>
+  <text x="24" y="452" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Audit Logs</text>
+  <text x="24" y="488" font-family="system-ui, sans-serif" font-size="14" fill="#2C3E50">Support Desk</text>
+  <rect x="12" y="530" width="196" height="32" rx="6" fill="#E0E0E0"/>
+  <text x="110" y="550" font-family="system-ui, sans-serif" font-size="13" fill="#2C3E50" text-anchor="middle">Global Search (WYC ID / Name / Country)</text>
+  <!-- Main content -->
+  <text x="248" y="108" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#2C3E50">Home Dashboard</text>
+  <text x="248" y="136" font-family="system-ui, sans-serif" font-size="13" fill="#6C757D">KPIs, alerts, pending queues, sync health</text>
+  <!-- KPI cards -->
+  <rect x="248" y="160" width="260" height="100" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="378" y="200" font-family="system-ui, sans-serif" font-size="12" fill="#6C757D" text-anchor="middle">Pending Verification</text>
+  <text x="378" y="238" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="#FFB366" text-anchor="middle">142</text>
+  <rect x="528" y="160" width="260" height="100" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="658" y="200" font-family="system-ui, sans-serif" font-size="12" fill="#6C757D" text-anchor="middle">Approved (WYC ID Issued)</text>
+  <text x="658" y="238" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="#98D98E" text-anchor="middle">756</text>
+  <rect x="808" y="160" width="260" height="100" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="938" y="200" font-family="system-ui, sans-serif" font-size="12" fill="#6C757D" text-anchor="middle">Sync Errors (TMS / Accreditation)</text>
+  <text x="938" y="238" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="#E74C3C" text-anchor="middle">3</text>
+  <rect x="1088" y="160" width="260" height="100" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="1218" y="200" font-family="system-ui, sans-serif" font-size="12" fill="#6C757D" text-anchor="middle">Countries Registered</text>
+  <text x="1218" y="238" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="#87CEEB" text-anchor="middle">42</text>
+  <!-- Alerts -->
+  <rect x="248" y="280" width="1100" height="120" rx="8" fill="#FFF8E7" stroke="#FFB366" stroke-width="1"/>
+  <text x="268" y="312" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#2C3E50">Alerts</text>
+  <text x="268" y="338" font-family="system-ui, sans-serif" font-size="13" fill="#2C3E50">" 3 records failed TMS sync  retry available. Last sync: 16 Feb 2026 14:32</text>
+  <text x="268" y="362" font-family="system-ui, sans-serif" font-size="13" fill="#2C3E50">" Registration deadline in 5 days. Correction Required: 28 applications</text>
+  <text x="268" y="386" font-family="system-ui, sans-serif" font-size="13" fill="#2C3E50">" Asana code submission window closes in 72 hours</text>
+  <!-- Pending queues -->
+  <rect x="248" y="420" width="540" height="280" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="452" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#2C3E50">Pending Queues</text>
+  <line x1="248" y1="468" x2="788" y2="468" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="498" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Queue</text>
+  <text x="400" y="498" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Count</text>
+  <text x="520" y="498" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Action</text>
+  <line x1="248" y1="514" x2="788" y2="514" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="544" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Verification (Pending)</text>
+  <text x="400" y="544" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">142</text>
+  <rect x="500" y="524" width="80" height="28" rx="6" fill="#87CEEB"/>
+  <text x="540" y="542" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2C3E50" text-anchor="middle">Review</text>
+  <text x="268" y="578" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Correction Required</text>
+  <text x="400" y="578" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">28</text>
+  <rect x="500" y="558" width="80" height="28" rx="6" fill="#FFB366"/>
+  <text x="540" y="576" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2C3E50" text-anchor="middle">View</text>
+  <text x="268" y="612" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Accreditation Ready (not printed)</text>
+  <text x="400" y="612" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">89</text>
+  <rect x="500" y="592" width="80" height="28" rx="6" fill="#98D98E"/>
+  <text x="540" y="610" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#2C3E50" text-anchor="middle">Print</text>
+  <!-- Sync health -->
+  <rect x="808" y="420" width="540" height="280" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="828" y="452" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#2C3E50">Sync Health (TMS / Accreditation)</text>
+  <line x1="808" y1="468" x2="1348" y2="468" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="828" y="498" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Registration ’ TMS: Last sync 16 Feb 14:30  Success 756, Failed 3</text>
+  <text x="828" y="528" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Registration ’ Accreditation: Last sync 16 Feb 14:30  Success 756, Failed 0</text>
+  <text x="828" y="558" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">TMS ” Accreditation: Roster/print status in sync</text>
+  <rect x="828" y="590" width="120" height="36" rx="6" fill="#98D98E"/>
+  <text x="888" y="613" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#2C3E50" text-anchor="middle">Retry Failed</text>
+</svg>

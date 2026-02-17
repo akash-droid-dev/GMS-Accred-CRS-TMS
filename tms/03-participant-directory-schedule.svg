@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" width="1400" height="900">
+  <defs><linearGradient id="pdBg" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" style="stop-color:#FFFFFF"/><stop offset="100%" style="stop-color:#F0FDF4"/></linearGradient></defs>
+  <rect width="1400" height="900" fill="url(#pdBg)"/>
+  <rect x="0" y="0" width="1400" height="64" fill="#87CEEB"/>
+  <text x="24" y="38" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#2C3E50">WYC 2026 " TMS</text>
+  <text x="248" y="108" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#2C3E50">Participant Directory &amp; Schedule (WYC-TMS-FR-020, FR-030, FR-031)</text>
+  <text x="248" y="136" font-family="system-ui, sans-serif" font-size="13" fill="#6C757D">View/search by Unique ID, name, delegation, role, category, status. Create sessions; conflict detection.</text>
+  <rect x="248" y="156" width="400" height="40" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="181" font-family="system-ui, sans-serif" font-size="13" fill="#6C757D">Search by WYC ID, name, delegation...</text>
+  <rect x="668" y="156" width="120" height="40" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="728" y="181" font-family="system-ui, sans-serif" font-size="13" fill="#2C3E50" text-anchor="middle">Verified</text>
+  <rect x="798" y="156" width="100" height="40" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="848" y="181" font-family="system-ui, sans-serif" font-size="13" fill="#2C3E50" text-anchor="middle">Check-in</text>
+  <rect x="908" y="156" width="180" height="40" rx="8" fill="#98D98E"/>
+  <text x="998" y="181" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#2C3E50" text-anchor="middle">Create Session</text>
+  <rect x="248" y="216" width="540" height="380" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="248" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#2C3E50">Participant Directory</text>
+  <line x1="248" y1="268" x2="788" y2="268" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="298" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">WYC ID</text>
+  <text x="400" y="298" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Name</text>
+  <text x="520" y="298" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Delegation</text>
+  <text x="640" y="298" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Status</text>
+  <line x1="248" y1="314" x2="788" y2="314" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="344" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">WYC26-000756</text>
+  <text x="400" y="344" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Priya Sharma</text>
+  <text x="520" y="344" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">India</text>
+  <text x="640" y="344" font-family="system-ui, sans-serif" font-size="12" fill="#98D98E">Verified</text>
+  <text x="268" y="378" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">WYC26-000755</text>
+  <text x="400" y="378" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">John Doe</text>
+  <text x="520" y="378" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">USA</text>
+  <text x="640" y="378" font-family="system-ui, sans-serif" font-size="12" fill="#98D98E">Checked-in</text>
+  <text x="268" y="412" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">WYC26-000754</text>
+  <text x="400" y="412" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Amit Kumar</text>
+  <text x="520" y="412" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Maharashtra</text>
+  <text x="640" y="412" font-family="system-ui, sans-serif" font-size="12" fill="#FFB366">Withdrawn</text>
+  <line x1="248" y1="436" x2="788" y2="436" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="470" font-family="system-ui, sans-serif" font-size="11" fill="#6C757D">Export available. Check-in/attendance per session (FR-023); conflicts: same athlete overlapping, judge double-booked, FOP overrun (FR-031)</text>
+  <rect x="808" y="216" width="540" height="380" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="828" y="248" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#2C3E50">Daily Schedule (Venue / FOP, sessions, rounds, start times)</text>
+  <line x1="808" y1="268" x2="1348" y2="268" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="828" y="298" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Session</text>
+  <text x="980" y="298" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Event / Round</text>
+  <text x="1180" y="298" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#2C3E50">Start</text>
+  <line x1="808" y1="314" x2="1348" y2="314" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="828" y="344" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Session 1  Main Arena</text>
+  <text x="980" y="344" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Traditional Yogasana Sub Junior G  Qualifying</text>
+  <text x="1180" y="344" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">09:00</text>
+  <text x="828" y="378" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Session 2  Main Arena</text>
+  <text x="980" y="378" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">Traditional Yogasana Sub Junior B  Qualifying</text>
+  <text x="1180" y="378" font-family="system-ui, sans-serif" font-size="12" fill="#2C3E50">11:00</text>
+  <rect x="828" y="398" width="200" height="24" rx="4" fill="#FFF8E7" stroke="#FFB366" stroke-width="1"/>
+  <text x="928" y="415" font-family="system-ui, sans-serif" font-size="11" fill="#2C3E50" text-anchor="middle">  Conflict: 1 athlete in overlapping sessions</text>
+  <text x="828" y="450" font-family="system-ui, sans-serif" font-size="11" fill="#6C757D">Publish schedule with versioning (FR-032). Cannot publish with critical conflicts.</text>
+  <rect x="248" y="616" width="1100" height="220" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <text x="268" y="648" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#2C3E50">Draw &amp; Start Lists (FR-040, FR-041, FR-042)</text>
+  <text x="268" y="676" font-family="system-ui, sans-serif" font-size="12" fill="#6C757D">Chit/random draw engine; manual override with reason and audit; start list publication with printable PDF and read-only links.</text>
+  <rect x="268" y="692" width="160" height="36" rx="6" fill="#87CEEB"/>
+  <text x="348" y="715" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#2C3E50" text-anchor="middle">Generate Draw</text>
+  <rect x="448" y="692" width="140" height="36" rx="6" fill="#FFB366"/>
+  <text x="518" y="715" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#2C3E50" text-anchor="middle">Publish Start List</text>
+</svg>
